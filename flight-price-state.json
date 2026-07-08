@@ -1,1 +1,13 @@
-{}
+{
+  "last_check_date": "2026-07-08",
+  "last_check_status": "failed",
+  "last_check_error": "Kon geen betrouwbare live prijzen ophalen: alle geraadpleegde boekings-/vergelijkingssites (Ryanair, TUI fly, Corendon, Kayak, Skyscanner, Expedia, Kiwi.com, Jetcost e.a.) blokkeerden geautomatiseerde toegang (HTTP 403, zowel via directe netwerktoegang als via de webfetch-tool) voor deze sessie. Alleen algemene 'vanaf'-teaserprijzen uit zoekresultaten waren beschikbaar, geen prijs voor de exacte data/samenstelling (2 volwassenen + 2 kinderen).",
+  "best_total_price_eur": null,
+  "route": null,
+  "departure_airport": null,
+  "outbound_date": null,
+  "return_date": null,
+  "direct_flight": null,
+  "total_travel_time": null,
+  "notes": "Nog geen geverifieerde prijs vastgelegd. Directe vluchtopties geïdentificeerd via zoekresultaten (niet geprijsd voor exacte data/gezinssamenstelling): Ryanair CRL-TFS (~4u30, non-stop, enige maatschappij op die route), TUI fly BRU-TFS (~5u, non-stop) en OST-TFS (~5u, non-stop), Corendon EIN-TFS (~4u30, non-stop). Voor LIL-TFS is geen directe vlucht gevonden (enkel via connecties of eventueel Volotea, niet bevestigd)."
+}
