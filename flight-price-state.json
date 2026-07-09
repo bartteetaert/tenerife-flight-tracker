@@ -1,1 +1,72 @@
-{}
+{
+  "lastChecked": "2026-07-09",
+  "party": "2 volwassenen + 2 kinderen (2 en 4 jaar op moment van vlucht)",
+  "bestOption": {
+    "totalPrice": 900,
+    "priceRangeLow": 800,
+    "priceRangeHigh": 960,
+    "currency": "EUR",
+    "departureAirport": "Brussels Charleroi (CRL)",
+    "arrivalAirport": "Tenerife Zuid (TFS)",
+    "airline": "Ryanair",
+    "outboundDate": "2026-07-21",
+    "returnDate": "2026-07-28",
+    "nights": 7,
+    "isDirect": true,
+    "flightDurationEachWay": "~4u30",
+    "notes": "Basisprijs Ryanair, exclusief ruimbagage/stoelkeuze. Ryanair hanteert geen kindertarief voor 2-11 jaar: kinderen betalen hetzelfde tarief als volwassenen.",
+    "priceConfidence": "laag-gemiddeld: prijs is een schatting op basis van zoekresultaten/aggregators, NIET geverifieerd op een live boekingspagina (booking sites gaven HTTP 403 door netwerkbeleid van deze omgeving)",
+    "sourceUrl": "https://www.ryanair.com"
+  },
+  "allOptionsChecked": [
+    {
+      "departureAirport": "Ostend-Brugge (OST)",
+      "airline": "TUI fly Belgium",
+      "isDirect": true,
+      "flightDurationEachWay": "~5u00",
+      "estimatedTotalRangeEUR": [1900, 2200],
+      "priceConfidence": "laag-gemiddeld"
+    },
+    {
+      "departureAirport": "Brussel Zaventem (BRU)",
+      "airline": "Brussels Airlines / TUI fly Belgium",
+      "isDirect": true,
+      "flightDurationEachWay": "~4u55",
+      "estimatedTotalRangeEUR": [1300, 1500],
+      "priceConfidence": "laag"
+    },
+    {
+      "departureAirport": "Brussels Charleroi (CRL)",
+      "airline": "Ryanair",
+      "isDirect": true,
+      "flightDurationEachWay": "~4u30",
+      "estimatedTotalRangeEUR": [800, 960],
+      "priceConfidence": "laag-gemiddeld"
+    },
+    {
+      "departureAirport": "Eindhoven (EIN)",
+      "airline": "Ryanair / Transavia / TUI fly Nederland",
+      "isDirect": true,
+      "flightDurationEachWay": "~4u40",
+      "estimatedTotalRangeEUR": [1120, 1560],
+      "priceConfidence": "laag"
+    },
+    {
+      "departureAirport": "Lille (LIL)",
+      "airline": "Volotea",
+      "isDirect": true,
+      "flightDurationEachWay": "~4u35",
+      "estimatedTotalRangeEUR": [1150, 1500],
+      "priceConfidence": "laag-gemiddeld",
+      "notes": "Slechts 1x per week (dinsdag), beperkt aantal 7-nachten combinaties mogelijk"
+    }
+  ],
+  "runHistory": [
+    {
+      "date": "2026-07-09",
+      "type": "eerste_check",
+      "bestTotalPrice": 900,
+      "bestDepartureAirport": "Brussels Charleroi (CRL)"
+    }
+  ]
+}
