@@ -1,1 +1,26 @@
-{}
+{
+  "last_checked": "2026-07-12",
+  "status": "no_confirmed_price",
+  "best_total_price_eur": null,
+  "currency": "EUR",
+  "route": null,
+  "departure_airport": null,
+  "outbound_date": null,
+  "return_date": null,
+  "direct_flight": null,
+  "total_travel_time": null,
+  "passengers": {
+    "adults": 2,
+    "children": 2,
+    "children_ages_at_travel": [2, 4]
+  },
+  "search_window": {
+    "outbound_between": ["2026-07-20", "2026-08-05"],
+    "min_stay_nights": 7,
+    "alt_stay_nights_if_50eur_cheaper": [5, 6]
+  },
+  "candidate_airports": ["OST", "BRU", "CRL", "EIN", "LIL"],
+  "destination": "TFS",
+  "notes": "First run (2026-07-12): could not obtain a confirmed, date-specific total price for 2 adults + 2 children. All booking engines tried (Ryanair, TUI fly Belgium/NL, Corendon, Transavia, Volotea, Skyscanner, Kayak, Expedia, Google Flights) blocked automated access (HTTP 403) or require JS rendering unavailable in this environment. Established: all routes on this corridor are direct-flight only (fastest EIN ~4h15; connections via Madrid/Barcelona run 8-12h+ and are excluded by the +2h rule). Confirmed no separate child fare tier (ages 2-11) on Ryanair/TUI fly/Volotea - children pay adult fare. No baseline price exists yet for future comparison. Additionally, the Gmail MCP connector's authorization expired this run, so no email/draft could be sent - this needs to be re-authorized before the next run can notify by email.",
+  "email_sent": false
+}
