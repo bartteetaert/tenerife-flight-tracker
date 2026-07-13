@@ -1,1 +1,22 @@
-{}
+{
+  "last_check_date": "2026-07-13",
+  "status": "no_confirmed_price",
+  "note": "Automated live price lookup failed: outbound network access to flight booking/comparison sites (Ryanair, TUI fly, Transavia, Corendon, Skyscanner, Google Flights, Kayak, idealo, Omio) was blocked by this environment's network egress policy (explicit HTTP 403 policy denial via proxy and via WebFetch on every site tried). No reliable total price could be established, so no baseline price has been recorded. Additionally, the Gmail integration requires re-authorization (token expired), so the alert email could not be sent.",
+  "party": "2 adults + 1 child (2 years old) + 1 child (4 years old), both children require seats (no infant fare)",
+  "search_criteria": {
+    "departure_airports": ["OST", "BRU", "CRL", "EIN", "LIL"],
+    "destination": "TFS",
+    "outbound_window": "2026-07-20 to 2026-08-05",
+    "min_stay_nights": 7,
+    "stopover_rule": "connections allowed only if total travel time <= fastest direct time + 2 hours"
+  },
+  "unconfirmed_research_estimates_2026_07_13": {
+    "disclaimer": "Not live/confirmed prices - based on WebSearch snippets only",
+    "OST": "~EUR 1600-2000 total (TUI fly only, direct ~4h50/5h05)",
+    "BRU": "~EUR 1300-1600 total (Brussels Airlines/TUI fly/Transavia, direct ~4h30/4h20)",
+    "CRL": "~EUR 1000-1400 total (Ryanair, direct ~4h20-4h30) - likely cheapest of the four",
+    "EIN": "~EUR 1100-1500 total (Ryanair/Transavia/Corendon, direct ~4h30)",
+    "LIL": "no viable option - only direct operator (Volotea) runs Nov-Mar only, not in summer 2026"
+  },
+  "action_needed": "Widen this environment's network egress policy to allow the airline/comparison domains above, and re-authorize the Gmail MCP connection, before this monitor can produce real, sendable results."
+}
