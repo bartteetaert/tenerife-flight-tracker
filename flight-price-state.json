@@ -1,1 +1,49 @@
-{}
+{
+  "last_check_date": "2026-07-14",
+  "run_type": "first_run",
+  "party": {
+    "adults": 2,
+    "children": [
+      { "age_at_flight": 2 },
+      { "age_at_flight": 4 }
+    ],
+    "note": "Geen infant/baby-tarief; beide kinderen 2+ jaar en tellen als kindertarief/volledig stoeltarief waar van toepassing."
+  },
+  "search_window": {
+    "outbound_between": "2026-07-20",
+    "outbound_and": "2026-08-05",
+    "min_stay_days": 7,
+    "shorter_stay_alternative_threshold_eur": 50
+  },
+  "flight_duration_rule": {
+    "fastest_direct_one_way_minutes": 270,
+    "max_extra_minutes_for_stopover": 120
+  },
+  "best_option_found": {
+    "status": "UNVERIFIED_ESTIMATE",
+    "confidence": "low",
+    "departure_airport": "CRL",
+    "airline": "Ryanair",
+    "direct": true,
+    "one_way_duration_minutes_approx": 270,
+    "example_outbound_date": "2026-07-23",
+    "example_return_date": "2026-07-30",
+    "stay_days": 7,
+    "total_price_eur_estimate_range": [900, 1700],
+    "total_price_eur_point_estimate": 1250,
+    "currency": "EUR",
+    "source_url": "https://www.ryanair.com/be/nl/goedkope-vliegtickets/brussel-charleroi-naar-tenerife-south/",
+    "reason_low_confidence": "Alle geprobeerde live boekingssites en vergelijkers (Ryanair, TUI fly BE/NL/FR, Transavia, Skyscanner, Opodo, Jetcost, Kiwi.com, idealo, Cheaptickets.be, Expedia, eDreams, r.jina.ai proxy) gaven HTTP 403 Forbidden bij geautomatiseerde toegang. Prijs is afgeleid van teaser/'vanaf'-tarieven en marktgemiddelden, opgeschaald voor hoogseizoen + last-minute (14 juli 2026 t.o.v. venster 20 juli-5 aug), niet van een live 2 volwassenen + 2 kinderen offerte."
+  },
+  "other_candidate_routes_qualitative": [
+    { "airport": "BRU", "airlines_direct": ["Brussels Airlines", "TUI fly BE", "Transavia"], "one_way_duration_minutes_approx": 285 },
+    { "airport": "EIN", "airlines_direct": ["Transavia", "TUI fly NL"], "one_way_duration_minutes_approx": 290, "note": "Corendon vliegt niet meer rechtstreeks Eindhoven-Tenerife Zuid" },
+    { "airport": "OST", "airlines_direct": ["TUI fly BE"], "one_way_duration_minutes_approx": 290, "note": "Beperkte frequentie (~2-4x/week)" },
+    { "airport": "LIL", "airlines_direct": ["TUI fly France"], "one_way_duration_minutes_approx": 290, "note": "Zeer beperkte frequentie (~1x/week)" }
+  ],
+  "excluded_stopover_options": [
+    { "route": "BRU-TFS via Madrid", "total_duration_minutes_approx": 410, "reason": "meer dan 2u extra t.o.v. directe vlucht" },
+    { "route": "BRU-TFS via Barcelona", "total_duration_minutes_approx": 500, "reason": "ruim meer dan 2u extra t.o.v. directe vlucht" }
+  ],
+  "action_needed": "Live prijzen konden niet automatisch worden opgehaald (bot-blokkering op alle geprobeerde sites). Handmatige verificatie aanbevolen, vooral omdat het zoekvenster grotendeels last-minute is."
+}
