@@ -1,1 +1,30 @@
-{}
+{
+  "laatste_update": "2026-07-15",
+  "run_type": "eerste_check",
+  "totaalprijs_eur": 950,
+  "prijsrange_eur": {
+    "min": 850,
+    "max": 1050
+  },
+  "vertrekluchthaven": "CRL",
+  "vertrekluchthaven_naam": "Brussel-Charleroi",
+  "aankomstluchthaven": "TFS (Tenerife Zuid)",
+  "heenvlucht_datum": "2026-07-21",
+  "terugvlucht_datum": "2026-07-28",
+  "verblijfsduur_nachten": 7,
+  "direct_vlucht": true,
+  "totale_reistijd_heen": "ca. 4u30",
+  "totale_reistijd_terug": "ca. 4u30",
+  "maatschappij": "Ryanair",
+  "passagiers": "2 volwassenen + 2 kinderen (2 en 4 jaar, kindertarief, geen infant-tarief)",
+  "booking_link": "https://www.ryanair.com/flights/gb/en/flights-from-charleroi-to-tenerife",
+  "betrouwbaarheid": "LAAG",
+  "notitie": "Alle 5 vertrekluchthavens (OST, BRU, CRL, EIN, LIL) zijn onderzocht. Live boekingssites (Ryanair, TUI fly, Skyscanner, Kayak, eDreands, Kiwi, Google Flights e.a.) blokkeerden geautomatiseerde price-scraping (HTTP 403), dus geen enkele prijs kon live bevestigd worden. Onderstaande cijfers zijn schattingen op basis van cached zoekresultaten en typische tarieven, NIET een geverifieerde boekingsprijs. CRL (Ryanair, direct, ~4u30) en LIL (Volotea, direct, ~4u, enkel wekelijkse zondagvlucht, geschat €800-1200) lagen zeer dicht bij elkaar; CRL is als goedkoopste optie gekozen omdat de bandbreedte iets lager lag en er dagelijks meerdere vluchten zijn i.p.v. één per week. EIN (~4u35, geschat €900-1400) en BRU (TUI fly, ~4u40, geschat €1000-1400) waren duurder. OST (enige optie TUI fly, ~5u05) was duidelijk het duurst (geschat €1500-2000). Handmatige verificatie van de exacte prijs wordt sterk aanbevolen bij het boeken.",
+  "alle_luchthavens_onderzocht": {
+    "OST": {"prijsrange_eur": [1500, 2000], "direct": true, "maatschappij": "TUI fly Belgium", "reistijd": "ca. 5u05"},
+    "BRU": {"prijsrange_eur": [1000, 1400], "direct": true, "maatschappij": "TUI fly Belgium", "reistijd": "ca. 4u40"},
+    "CRL": {"prijsrange_eur": [850, 1050], "direct": true, "maatschappij": "Ryanair", "reistijd": "ca. 4u30"},
+    "EIN": {"prijsrange_eur": [900, 1400], "direct": true, "maatschappij": "Ryanair/Transavia/TUI fly NL", "reistijd": "ca. 4u35"},
+    "LIL": {"prijsrange_eur": [800, 1200], "direct": true, "maatschappij": "Volotea", "reistijd": "ca. 4u00", "opmerking": "slechts 1x per week (zondag), enige passende data 26 jul - 2 aug"}
+  }
+}
