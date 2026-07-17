@@ -1,1 +1,23 @@
-{}
+{
+  "status": "blocked",
+  "last_check_date": "2026-07-17",
+  "best_price_total_eur": null,
+  "route": null,
+  "note": "Automated check could not complete: this environment's network egress policy blocks outbound access to airline and travel-booking sites (Ryanair, TUI fly, Transavia, Volotea, Kayak, Skyscanner, eDreams, Expedia, etc. all returned 403 policy-denial on WebFetch/CONNECT). Only the hosted WebSearch tool worked, and it only returns generic cached 'from €X' teaser snippets, not a verified total price for 2 adults + 2 children on specific dates. No price comparison could be made and no email was sent, to avoid reporting a fabricated or misleading price. Fix: adjust this environment's network policy to allow outbound HTTPS to airline/OTA domains, then re-run.",
+  "airports_checked": ["OST", "BRU", "CRL", "EIN", "LIL"],
+  "airlines_identified": {
+    "OST": "TUI fly Belgium (only nonstop operator)",
+    "CRL": "Ryanair (only nonstop operator)",
+    "BRU": "Brussels Airlines, Transavia, TUI fly",
+    "EIN": "Transavia, Corendon, TUI fly Netherlands",
+    "LIL": "Volotea (only nonstop operator; easyJet does not serve this route)"
+  },
+  "child_fare_policy_notes": {
+    "Ryanair": "children 2-11 pay same fare as adult, no discount",
+    "TUI fly": "children 2-11 pay same fare as adult, no discount",
+    "Transavia": "child 2+ requires own seat at full adult fare, no discount",
+    "Volotea": "same base fare as adult, minor tax differences only",
+    "Brussels Airlines": "20% discount on base fare only (b.family program) for children 2-11",
+    "Corendon": "child discount documented for flight+hotel packages only, not confirmed for flight-only"
+  }
+}
