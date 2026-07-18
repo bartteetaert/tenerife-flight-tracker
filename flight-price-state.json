@@ -1,1 +1,58 @@
-{}
+{
+  "last_run_date": "2026-07-18",
+  "run_number": 1,
+  "status": "blocked_no_reliable_data",
+  "status_note": "Live flight booking/metasearch sites (Google Flights, Skyscanner, Kayak, Ryanair, Vueling, TUI fly, Transavia, Corendon, Volotea) all returned HTTP 403 from this environment's egress proxy (confirmed policy denial, not a transient error). Gmail MCP also failed with an expired token, so no email/draft could be sent either. No confirmed, bookable total price was obtained. Do not treat rough_estimates below as a reliable baseline for future price-change comparisons.",
+  "confirmed_best_total_price_eur": null,
+  "confirmed_route": null,
+  "confirmed_dates": null,
+  "confirmed_direct": null,
+  "party": "2 adults + 2 children (ages 2 and 4 at travel time)",
+  "search_window": {
+    "outbound_between": "2026-07-20",
+    "outbound_and": "2026-08-05",
+    "min_nights": 7
+  },
+  "rough_estimates": [
+    {
+      "airport": "EIN",
+      "fastest_direct_each_way": "~4h40-4h50",
+      "carriers_direct": ["Ryanair", "Transavia", "TUI fly Netherlands"],
+      "estimated_total_eur_range": "800-1280",
+      "confidence": "low"
+    },
+    {
+      "airport": "BRU",
+      "fastest_direct_each_way": "~4h30",
+      "carriers_direct": ["Brussels Airlines", "TUI fly Belgium", "Transavia"],
+      "estimated_total_eur_range": "1000-1600",
+      "confidence": "low"
+    },
+    {
+      "airport": "CRL",
+      "fastest_direct_each_way": "~4h30",
+      "carriers_direct": ["Ryanair"],
+      "estimated_total_eur_range": "1200-2000",
+      "confidence": "low"
+    },
+    {
+      "airport": "OST",
+      "fastest_direct_each_way": "~5h00 outbound / ~4h50 return",
+      "carriers_direct": ["TUI fly Belgium"],
+      "candidate_dates": "2026-07-22 to 2026-07-29 (7 nights)",
+      "estimated_total_eur_range": "1600-1700",
+      "confidence": "low"
+    },
+    {
+      "airport": "LIL",
+      "fastest_direct_each_way": "no direct service in this window (Volotea LIL-TFS is winter-only, Dec-Apr)",
+      "best_itinerary": "1-stop via Barcelona (Volotea LIL-BCN + Vueling BCN-TFS), within 2h rule since this is the baseline itinerary",
+      "estimated_total_eur_range": "1800-2400",
+      "confidence": "low"
+    }
+  ],
+  "blockers_for_next_run": [
+    "Outbound network policy in this environment denies (HTTP 403) connections to flight booking/metasearch domains (services-api.ryanair.com, www.transavia.com, and similar for other providers) — needs an egress allowlist change to fix.",
+    "Gmail MCP connector token expired — needs re-authorization before it can create drafts or read mail."
+  ]
+}
