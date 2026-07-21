@@ -1,1 +1,61 @@
-{}
+{
+  "last_checked": "2026-07-21",
+  "run_type": "first_run",
+  "passengers": {
+    "adults": 2,
+    "children": [2, 4]
+  },
+  "best_option": {
+    "confidence": "low",
+    "note": "No live booking-engine price could be retrieved this run — Ryanair, TUI fly, Google Flights, Skyscanner, Kayak, Expedia, Kiwi, Trip.com, easyJet, Volotea and azair.eu all returned HTTP 403 to automated requests. This is a synthesized estimate from indexed/historical fare data, not a confirmed quote for these exact dates and passengers. Treat with caution until a run gets a real price.",
+    "departure_airport": "CRL",
+    "departure_airport_name": "Brussels Charleroi",
+    "airline": "Ryanair",
+    "outbound_date_estimate": "2026-07-28",
+    "return_date_estimate": "2026-08-04",
+    "nights": 7,
+    "direct": true,
+    "total_travel_time_outbound": "~4h20-4h30",
+    "total_travel_time_return": "~4h20-4h30",
+    "total_price_eur_estimate_range": [1500, 1900],
+    "price_per_person_eur_estimate_range": [375, 475]
+  },
+  "runner_ups": [
+    {
+      "departure_airport": "EIN",
+      "airline": "Ryanair/Transavia",
+      "direct": true,
+      "total_travel_time": "~4h35-4h50",
+      "total_price_eur_estimate_range": [1600, 2100],
+      "confidence": "low"
+    },
+    {
+      "departure_airport": "OST",
+      "airline": "TUI fly Belgium",
+      "direct": true,
+      "total_travel_time": "~4h40",
+      "total_price_eur_estimate_range": [1780, 2120],
+      "confidence": "medium - based on real Expedia price examples of $483-573 pp RT in this date window",
+      "note": "Most reliable data point found this run, used as an upper-bound sanity check."
+    },
+    {
+      "departure_airport": "LIL",
+      "airline": "easyJet/Volotea",
+      "direct": true,
+      "total_travel_time": "~4h35",
+      "total_price_eur_estimate_range": null,
+      "confidence": "low"
+    },
+    {
+      "departure_airport": "BRU",
+      "airline": "TUI fly/Brussels Airlines/Transavia",
+      "direct": true,
+      "total_travel_time": "~4h30",
+      "total_price_eur_estimate_range": null,
+      "confidence": "low - no confirmed fare data found"
+    }
+  ],
+  "child_fare_note": "Ryanair, Transavia, easyJet and TUI fly (flight-only) charge full adult fare for children aged 2+; only under-2 lap infants get a discount. TUI fly child discounts apply to package holidays only, not flight-only tickets.",
+  "email_sent": false,
+  "email_not_sent_reason": "Gmail MCP connector is not authorized for this account/session; OAuth flow cannot run in a non-interactive scheduled session."
+}
